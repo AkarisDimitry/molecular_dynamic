@@ -1,1 +1,0 @@
-from thermostat.Thermostat import *
